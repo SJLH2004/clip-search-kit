@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![selftest](https://img.shields.io/badge/selftest-35%2F35-brightgreen)
+![selftest](https://img.shields.io/badge/selftest-36%2F36-brightgreen)
 ![cloud deps](https://img.shields.io/badge/cloud%20deps-none-success)
 
 > 把一目录视频素材变成「说人话就能找到画面和台词」的本地检索服务。
@@ -32,7 +32,7 @@ python -m clipkit serve       # local web UI
 ```
 
 ```bash
-python selftest.py            # 35/35 checks, no third-party deps required
+python selftest.py            # 36/36 checks, no third-party deps required
 ```
 
 ---
