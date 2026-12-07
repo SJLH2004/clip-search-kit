@@ -1,12 +1,41 @@
 # clipkit · 素材语义检索
 
-> 把一目录视频素材变成「说人话就能找到画面和台词」的本地检索服务。
-> 输入中文描述 → 找到对应画面帧、所属素材、大致时间点。全程本地，不上传素材。
-
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![selftest](https://img.shields.io/badge/selftest-35%2F35-brightgreen)
 ![cloud deps](https://img.shields.io/badge/cloud%20deps-none-success)
+
+> 把一目录视频素材变成「说人话就能找到画面和台词」的本地检索服务。
+> 输入中文描述 → 找到对应画面帧、所属素材、大致时间点。全程本地，不上传素材。
+
+---
+
+### English overview
+
+`clipkit` turns a folder of video footage into a **searchable local index**. Describe a
+shot in plain language — *"the shot where he bows with fists together"* — and get the
+matching frame, the source clip and a timestamp. Transcripts are searchable too.
+Everything runs on your machine; nothing is uploaded.
+
+- **Semantic frame search** — describe the picture, get the closest frames with the
+  source file and timecode, plus *why* a frame matched (VLM description + visual
+  similarity blended).
+- **Transcript search** — keyword search over ASR output, semantic fallback when a
+  keyword misses.
+- **Local only** — no cloud dependencies; a local web UI and a CLI.
+
+```bash
+pip install -e ".[basic]"     # [semantic] adds embeddings, [full] adds whisper
+python -m clipkit init ~/footage
+python -m clipkit index
+python -m clipkit serve       # local web UI
+```
+
+```bash
+python selftest.py            # 35/35 checks, no third-party deps required
+```
+
+---
 
 ![界面截图](docs/demo-search.png)
 
