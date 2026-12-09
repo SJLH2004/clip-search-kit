@@ -1,5 +1,7 @@
 # clipkit · 素材语义检索
 
+![CI coverage](https://img.shields.io/badge/CI-Linux%20%2B%20Windows-informational)
+
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![selftest](https://img.shields.io/badge/selftest-36%2F36-brightgreen)
