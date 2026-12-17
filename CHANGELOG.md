@@ -2,6 +2,16 @@
 
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [1.0.3] - 2026-12-17
+
+- **PyPI 分发名改为 `clip-search-kit`**：原包名 `clipkit` 已被 PyPI 上的另一个项目占用，
+  无法发布。模块名与 CLI 仍为 `clipkit`，安装命令：`pip install clip-search-kit`。
+- 修正 `pyproject.toml` 中占位的 Homepage 链接（`<you>` → `SJLH2004`）。
+
+## [1.0.2] - 2026-12-07
+
+- 文档：新增英文概览（语义检索 / 台词检索 / 本地运行 / 快速开始）。
+
 ## [1.0.1] - 2026-10-12
 
 文档与来源说明补充，无功能变更。

@@ -27,11 +27,13 @@ Everything runs on your machine; nothing is uploaded.
 - **Local only** — no cloud dependencies; a local web UI and a CLI.
 
 ```bash
-pip install -e ".[basic]"     # [semantic] adds embeddings, [full] adds whisper
+pip install clip-search-kit   # or: pip install -e ".[basic]"; [semantic] adds embeddings, [full] adds whisper
 python -m clipkit init ~/footage
 python -m clipkit index
 python -m clipkit serve       # local web UI
 ```
+
+> The distribution is named `clip-search-kit`; the module / CLI stays `clipkit`.
 
 ```bash
 python selftest.py            # 36/36 checks, no third-party deps required
