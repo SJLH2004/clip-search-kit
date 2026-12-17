@@ -1,17 +1,11 @@
 ---
 name: clip-search-kit
 description: >-
-  把一目录视频素材变成「说人话就能找到画面和台词」的本地语义检索服务。
-  当用户想按内容（而不是文件名）找素材、想给素材建可搜索索引、想做画面/台词检索、
-  想快速定位某个镜头在第几条素材的什么位置时使用。
-  也适用于：素材太多记不住文件名、剪辑时找不到「那个抱拳的镜头」、
-  想把口述台词做成可检索字幕库、想批量给素材打中文描述标签。
+  把一目录视频素材变成可搜索的本地语义检索：按内容找画面帧与台词，给出素材 + 时间码。
+  适合素材太多记不住文件名、找「那个镜头」、做台词字幕库、批量打中文描述标签。
 description_en: >-
-  Turn a folder of video footage into a local Chinese semantic search service
-  ("find the shot where someone salutes"). Use when the user wants to search
-  footage by content rather than filename, build a searchable index of clips,
-  locate a specific shot's position across source files, or turn spoken dialogue
-  into a searchable subtitle库.
+  Local Chinese semantic search over a folder of videos: find shots by content,
+  with transcript search, source clip and timecode.
 version: 1.0.1
 author: lead
 level: personal
